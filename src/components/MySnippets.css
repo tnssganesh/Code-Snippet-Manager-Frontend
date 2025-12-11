@@ -1,0 +1,92 @@
+/* MySnippets.css */
+
+/* Authentication Required Message */
+.auth-required-message {
+  padding: 2.5rem;
+  text-align: center;
+  color: #f87171;
+  font-size: 1.25rem;
+  background-color: #1f2937;
+  border-radius: 0.75rem;
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Loading Message */
+.loading-message {
+  text-align: center;
+  color: #818cf8;
+  padding: 2.5rem;
+  font-size: 1.125rem;
+}
+
+/* Error Message */
+.error-message {
+  text-align: center;
+  color: #f87171;
+  padding: 2.5rem;
+  font-size: 1.125rem;
+  border: 1px solid #ef4444;
+  border-radius: 0.5rem;
+  max-width: 32rem;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+/* Main Container */
+.my-snippets-container {
+  max-width: 80rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem;
+}
+
+/* Title */
+.my-snippets-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #4f46e5;
+}
+
+/* No Snippets Message */
+.no-snippets-message {
+  color: #9ca3af;
+  font-size: 1.125rem;
+}
+
+.create-snippet-link {
+  color: #818cf8;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.create-snippet-link:hover {
+  color: #a5b4fc;
+}
+
+/* Snippets Grid */
+.snippets-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Responsive Grid Layout */
+@media (min-width: 640px) {
+  .snippets-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .snippets-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

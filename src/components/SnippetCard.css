@@ -1,0 +1,71 @@
+.snippet-card {
+  background-color: #1f2937;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #374151;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.snippet-card:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  background-color: #374151;
+  transform: scale(1.02);
+}
+
+.snippet-card:active {
+  transform: scale(1);
+}
+
+.snippet-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.snippet-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: white;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 80%;
+}
+
+.snippet-language {
+  font-size: 0.75rem;
+  font-family: monospace;
+  background-color: #6366f1;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.snippet-author {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin-top: 0.5rem;
+}
+
+.author-name {
+  color: #a5b4fc;
+}
+
+.snippet-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.snippet-tag {
+  font-size: 0.75rem;
+  color: #a5b4fc;
+  background-color: #374151;
+  padding: 0.125rem 0.5rem;
+  border-radius: 9999px;
+}

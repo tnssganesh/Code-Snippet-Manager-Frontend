@@ -1,0 +1,115 @@
+.app-header {
+    background: #111827;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.45);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+}
+
+.header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 1.2rem;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+}
+
+.header-logo-text {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+.header-logo svg {
+    width: 26px;
+    height: 26px;
+    color: #818cf8;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.header-welcome {
+    display: none;
+    color: #d1d5db;
+    font-size: 0.85rem;
+}
+
+@media (min-width: 640px) {
+    .header-welcome {
+        display: inline;
+    }
+}
+
+.header-btn {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.15s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-indigo {
+    background: #4f46e5;
+    color: white;
+}
+
+.btn-indigo:hover {
+    background: #4338ca;
+}
+
+.btn-green {
+    background: #16a34a;
+    color: white;
+}
+
+.btn-green:hover {
+    background: #15803d;
+}
+
+.btn-outline {
+    background: transparent;
+    color: #818cf8;
+    border: 1px solid #818cf8;
+}
+
+.btn-outline:hover {
+    background: #818cf8;
+    color: #111827;
+}
+
+.btn-outline-light {
+    background: transparent;
+    color: #818cf8;
+    border: 1px solid #818cf8;
+}
+
+.btn-outline-light:hover {
+    background: #1e1b4b;
+}
+
+.btn-light {
+    background: transparent;
+    color: #818cf8;
+    border: 1px solid #818cf8;
+}
+
+.btn-light:hover {
+    background: #1f1e33;
+}
