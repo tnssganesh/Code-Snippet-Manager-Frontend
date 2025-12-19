@@ -22,7 +22,7 @@ const SnippetForm = () => {
     code: '',
     language: 'javascript',
     tags: '',
-    visibility: 'private'
+    visibility: 'public'
   });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
@@ -149,19 +149,7 @@ const SnippetForm = () => {
                 placeholder="e.g., node, express, api, jwt"
               />
             </div>
-            <div className="form-group flex-1">
-              <label htmlFor="visibility" className="form-label">Visibility</label>
-              <select
-                id="visibility"
-                name="visibility"
-                value={formData.visibility}
-                onChange={handleChange}
-                className="form-select"
-              >
-                  <option value="private">Private (Only you can see)</option>
-                  <option value="public">Public (Everyone can see)</option>
-              </select>
-            </div>
+           
         </div>
 
         {error && <p className="form-error">{error}</p>}

@@ -3,7 +3,7 @@ import { useSnippetVault } from './SnippetVaultContext';
 import './AuthForm.css';
 
 const API_BASE_URL = 'https://code-snippet-manager-backend.onrender.com/api';
-const MOCK_USER_ID = 'mock-user-id';
+const MOCK_USER_ID = 'mock-user-id-12345';
 
 //console.log('AuthForm loaded');
 

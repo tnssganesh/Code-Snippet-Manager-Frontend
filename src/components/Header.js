@@ -26,12 +26,7 @@ const Header = () => {
             <>
               <span className="header-welcome">Welcome, {user.name.split(' ')[0]}</span>
 
-              <button
-                onClick={() => setRoute({ page: 'mySnippets' })}
-                className="header-btn btn-indigo"
-              >
-                My Snippets
-              </button>
+           
 
               <button
                 onClick={() => setRoute({ page: 'createSnippet' })}

@@ -1,15 +1,19 @@
 import React, { useState, useEffect } from 'react';
 import { useSnippetVault } from './SnippetVaultContext';
 import SnippetCard from './SnippetCard';
+
 import './Dashboard.css';
 
 const API_BASE_URL = 'https://code-snippet-manager-backend.onrender.com/api';
 
 const Dashboard = () => {
-    const { setRoute } = useSnippetVault();
+    const { setRoute, user } = useSnippetVault();
     const [snippets, setSnippets] = useState([]);
     const [loading, setLoading] = useState(true);
     const [error, setError] = useState(null);
+
+   // console.log('Dashboard loaded');
+    
 
     useEffect(() => {
         const fetchPublicSnippets = async () => {

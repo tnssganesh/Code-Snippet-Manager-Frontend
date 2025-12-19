@@ -13,6 +13,7 @@ import Header from './Header';
 // FIX: SnippetForm and AuthForm are assumed to be in the current directory (./)
 import SnippetForm from './SnippetForm';
 import AuthForm from './AuthForm';
+import PleaseLogin from './PleaseLogin';
 
 /**
  * AppContent acts as the main application router and top-level layout component.
@@ -20,7 +21,7 @@ import AuthForm from './AuthForm';
  */
 const AppContent = () => {
     // Consume state and handlers from context
-    const { route, message } = useSnippetVault();
+    const { user,route, message } = useSnippetVault();
 
     // Use useMemo for the routing logic for performance
     const renderPage = useMemo(() => {
@@ -41,7 +42,7 @@ const AppContent = () => {
                 return <SnippetDetail />;
             case 'dashboard':
             default:
-                return <Dashboard />;
+                return <>{user ? <Dashboard /> : <PleaseLogin />}</>;
         }
     }, [route.page]); 
 
