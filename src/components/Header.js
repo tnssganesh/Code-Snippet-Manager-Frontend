@@ -4,7 +4,11 @@ import './Header.css';
 
 const Header = () => {
   const { user, setRoute, handleLogout } = useSnippetVault();
-
+console.log(user,"in heder");
+const loogoutClick=()=>{
+  handleLogout();
+  setRoute({ page: 'dashboard' });
+}
   return (
     <header className="app-header">
       <div className="header-inner">
@@ -22,6 +26,7 @@ const Header = () => {
 
         {/* Navigation */}
         <nav className="header-nav">
+          
           {user ? (
             <>
               <span className="header-welcome">Welcome, {user.name.split(' ')[0]}</span>
@@ -36,7 +41,7 @@ const Header = () => {
               </button>
 
               <button
-                onClick={handleLogout}
+                onClick={loogoutClick}
                 className="header-btn btn-outline"
               >
                 Logout

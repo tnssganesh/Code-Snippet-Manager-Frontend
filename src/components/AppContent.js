@@ -42,7 +42,8 @@ const AppContent = () => {
                 return <SnippetDetail />;
             case 'dashboard':
             default:
-                return <>{user ? <Dashboard /> : <PleaseLogin />}</>;
+                //console.log(user,"in appcontent");
+                return  <Dashboard /> ;
         }
     }, [route.page]); 
 

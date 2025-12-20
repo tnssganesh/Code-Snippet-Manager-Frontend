@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useSnippetVault } from './SnippetVaultContext';
 import SnippetCard from './SnippetCard';
+import PleaseLogin from './PleaseLogin';
 
 import './Dashboard.css';
 
@@ -51,8 +52,10 @@ const Dashboard = () => {
         );
 
     return (
-        <div className="dashboard-container">
-            <h2 className="dashboard-title">Public Snippets Feed</h2>
+        <div >
+            {user ? (
+                <div className="dashboard-container">
+                     <h2 className="dashboard-title">Public Snippets Feed</h2>
 
             {snippets.length === 0 ? (
                 <p className="dashboard-empty">
@@ -69,6 +72,10 @@ const Dashboard = () => {
                     ))}
                 </div>
             )}
+                </div>
+            ) : <PleaseLogin />}
+           
+           
         </div>
     );
 };
